@@ -371,7 +371,7 @@ A sync banner keeps workers informed about pending updates.
 
 <div align="center">
 
-### Built by [Ananmay](https://github.com/ananmay-cs)
+### Built by [Ananmay & Shashwat]
 
 Made with Flutter, Supabase and a lot of debugging.
 
