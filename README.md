@@ -57,7 +57,7 @@ for managers and field workers.
 - 🚩 Review and resolve reported issues
 - 📌 Select job locations directly from the map
 
-### 👷 Worker Dashboard
+### 👷 Worker's Dashboard
 
 - 📝 View assigned jobs
 - 📍 GPS-based check-in and check-out
